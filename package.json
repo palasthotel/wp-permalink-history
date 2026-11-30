@@ -36,7 +36,7 @@
 		"@cyclonedx/webpack-plugin": "5.3.3",
 		"@eslint/js": "^10.0.1",
 		"@types/react": "^19.3.0",
-		"@wordpress/components": "^44.0.0",
+		"@wordpress/components": "^45.0.0",
 		"@wordpress/core-data": "^9.1.0",
 		"@wordpress/data": "^11.0.0",
 		"@wordpress/editor": "^16.1.0",
