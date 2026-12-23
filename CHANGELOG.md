@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.7](https://github.com/palasthotel/wp-permalink-history/compare/v2.0.6...v2.0.7) (2026-12-23)
+
+
+### Bug Fixes
+
+* resolve the path "0" in the redirect lookup ([#140](https://github.com/palasthotel/wp-permalink-history/issues/140)) ([d5c8e16](https://github.com/palasthotel/wp-permalink-history/commit/d5c8e1695b924a38f31f14c0f94e02d90a1ca4cb))
+
 ## [2.0.6](https://github.com/palasthotel/wp-permalink-history/compare/v2.0.5...v2.0.6) (2026-10-02)
 
 
