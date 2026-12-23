@@ -73,7 +73,7 @@ class FindRedirectUseCase extends Component {
 	}
 
 	public function find(string $requestPath): ?string {
-		if (empty($requestPath)) return null;
+		if ($requestPath === "") return null;
 		if (is_multisite()) {
 			$requestPath = get_blog_details()->path . $requestPath;
 		}
