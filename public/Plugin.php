@@ -3,7 +3,7 @@
  * Plugin Name: Permalink History
  * Plugin URI: https://github.com/palasthotel/wp-permalink-history
  * Description: Saves a history of post and page permalinks and adds redirects for old permalinks.
- * Version: 2.0.6
+ * Version: 2.0.7
  * Requires at least: 6.6
  * Requires PHP: 8.0
  * Author: Palasthotel <webmaster@palasthotel.de>
